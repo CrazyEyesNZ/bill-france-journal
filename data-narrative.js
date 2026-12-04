@@ -858,7 +858,7 @@ const narrativeData = [
   ],
   [
     "Tuesday, 28 April 1942",
-    "The people ashore were continuing to turn it on for the visiting sailors, with invitations to swimming baths, a cigar factory, the Wembley Hotel and a number of other places.\n\nBill visited a cigar factory and thoroughly enjoyed himself there. He bought something before strolling around and eventually making his way to Palm Beach. “What a place,” he wrote, adding an amused “ahem!” and remarking that there was a great deal he could tell about it.\n\nHe started back at about 9.30 p.m. and stopped at the Blue Peter on the way, an experience that earned another emphatic “whew!” in the journal.\n\nBill also traded his lighter during the outing. It had been another full day ashore and one that clearly gave him plenty to write about."
+    "The people ashore were continuing to turn it on for the visiting sailors, with invitations to swimming baths, a cigar factory, the Wembley Hotel and a number of other places.\n\nBill visited a cigar factory and thoroughly enjoyed himself there. He bought something before strolling around and eventually making his way to Palm Beach. “What a place,” he wrote, adding an amused “ahem!” and remarking that there was a great deal he could tell about it.\n\nHe started back at about 9.30 p.m. and stopped at the Blue Peter on the way, an experience that earned another emphatic “whew!” in the journal.\n\nBill also traded his flannels during the outing. It had been another full day ashore and one that clearly gave him plenty to write about."
   ],
   [
     "Wednesday, 29 April 1942",
