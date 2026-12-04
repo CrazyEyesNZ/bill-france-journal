@@ -735,7 +735,7 @@ const entryData = [
   ],
   [
     "Wednesday, 24 December 1941",
-    "Still is rough as blazes. Doing A.A. shoot and low angle of 14 rounds. The former was alright the latter only fair. Had to take over towing of target – a devil of a job picking it up – lost a grapplin and few lines in progress – took us nearly an hour. Going like hell to be in before dark – to have a Xmas Eve and day ashore. – Seems rather doubtful – but all hope for the best. Wonder what leave we shall receive. A lot of stores have to be brought on board. Glad shooting exercise is over. Glad shooting exercise is over. The last three days have been very trying and wearying for us all. The grub while at sea has been awful, not enough, cooked badly and also tinned stuff mostly served.",
+    "Still is rough as blazes. Doing A.A. shoot and low angle of 14 rounds. The former was alright the latter only fair. Had to take over towing of target – a devil of a job picking it up – lost a grapplin and few lines in progress – took us nearly an hour. Going like hell to be in before dark – to have a Xmas Eve and day ashore. – Seems rather doubtful – but all hope for the best. Wonder what leave we shall receive. A lot of stores have to be brought on board. Glad shooting exercise is over. The last three days have been very trying and wearying for us all. The grub while at sea has been awful, not enough, cooked badly and also tinned stuff mostly served.",
     []
   ],
   [
