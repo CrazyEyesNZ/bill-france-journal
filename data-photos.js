@@ -10905,7 +10905,7 @@ const photoData = [
       "location": "HMNZS Tui",
       "date": "",
       "albumComment": "",
-      "caption": "",
+      "caption": "Gun on HMNZS Tui. Bert is wearing the glove.",
       "reverseText": "",
       "keywords": [
         "HMNZS Tui",
@@ -10919,7 +10919,9 @@ const photoData = [
         "gunnery"
       ],
       "description": "",
-      "people": [],
+      "people": [
+        "Bert"
+      ],
       "faceCount": 0,
       "companionPhotos": [],
       "journalEntries": [
