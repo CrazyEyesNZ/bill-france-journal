@@ -10925,7 +10925,7 @@ const photoData = [
       "journalEntries": [
         {
           "date": "Thursday, 11 December 1941",
-          "caption": "Gun on HMNZS Tui"
+          "caption": "Gun on HMNZS Tui. Bert is wearing the glove."
         }
       ]
     }
