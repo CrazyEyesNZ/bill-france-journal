@@ -646,7 +646,7 @@ const narrativeData = [
   ],
   [
     "Friday, 6 March 1942",
-    "Bill gave the sweeping store a good clean while snow fell heavily outside. He went ashore at 4.50 p.m., with the snow still falling and the weather bitterly cold. He bought some biscuits for the men and had to present a silver fern to the girl behind the counter.\n\nHe went ashore again at 7.30 p.m., giving a tin of pudding and tongue to the chap on the gate. After a couple of wets and seeing the barmaid, Bill went to the Craigburn dance and had a good time.\n\nA blizzard was blowing as he made his way back to the ship, and the snow was over the tops of his seaboots. He had never seen so much snow. Once aboard, he made some supper and turned in at 12.30 a.m."
+    "Bill gave the sweeping store a good clean while snow fell heavily outside. He went ashore at 4.50 p.m., with the snow still falling and the weather bitterly cold. He bought some biscuits for the men and had to present a silver fern to the girl behind the counter.\n\nHe went ashore again at 7.30 p.m., giving a tin of pudding and tongue to the chap on the gate. After a couple of wets and seeing the barmaid, Bill went to the Craigburn dance and had a good time.\n\nA blizzard was blowing as he made his way back to the ship, and the snow was over the tops of his seaboots. He had never seen so much snow. Once aboard, he made some supper and turned in at 12.30 p.m."
   ],
   [
     "Saturday, 7 March 1942",
