@@ -38,7 +38,7 @@ const narrativeData = [
   ],
   [
     "Sunday, 28 September 1941",
-    "Bill remained on duty, with the day following much of the usual routine. The weather was poor and there was little opportunity to do much beyond the work required of him.\n\nHe continued thinking about home and about the possibility of getting back to New Zealand. Mail and rumours of movements remained important to him, particularly whenever there was any suggestion that the New Zealanders might be sent home.\n\nThe day itself passed without any major incident, leaving Bill to get through his watch and the ordinary duties around the camp."
+    "Rain early in the morning gave way to sunshine. Bill finished duty at 12.30 p.m. He had arranged to meet Joan and took a couple of photographs during the day.\n\nAt 10 p.m., just after leaving Joan, Bill was walking down the road when the air-raid warning sounded. He heard a bomb falling and thought it was going to land near him.\n\nBill recorded that three bombs were dropped and one failed to explode. The Commodore's hut at HMS Raleigh was hit, close to where Bill was stationed.\n\nBill was back aboard at 10.30 p.m."
   ],
   [
     "Monday, 29 September 1941",
