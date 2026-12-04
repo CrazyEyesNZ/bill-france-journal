@@ -11310,5 +11310,50 @@ const photoData = [
       "companionPhotos": [],
       "journalEntries": []
     }
+  ],
+  [
+    "photos/IMG_6536.jpeg",
+    {
+      "photoId": "P00286",
+      "filename": "IMG_6536.jpeg",
+      "status": "Active",
+      "sortingBox": "Photos With Faces",
+      "location": "Bermuda",
+      "date": "1942-04-19",
+      "albumComment": "",
+      "caption": "William and Bert France with bicycles in Bermuda",
+      "reverseText": "",
+      "keywords": [
+        "Bermuda",
+        "April 1942",
+        "HMNZS Tui",
+        "New Zealand sailors",
+        "RNZN",
+        "Royal New Zealand Navy",
+        "bicycles",
+        "cycling",
+        "shore leave",
+        "wartime Bermuda",
+        "Second World War",
+        "WWII",
+        "William France",
+        "Bill France",
+        "Bert France",
+        "Sunday, 19 April 1942"
+      ],
+      "description": "Brothers William (Bill) France and Bert France pose in naval uniform with their bicycles outside a building in Bermuda. On 19 April 1942, his last day on the island, Bill recorded hiring a bicycle, touring and taking photographs.",
+      "people": [
+        "William France",
+        "Bert France"
+      ],
+      "faceCount": 2,
+      "companionPhotos": [],
+      "journalEntries": [
+        {
+          "date": "Sunday, 19 April 1942",
+          "caption": "William and Bert France with bicycles in Bermuda"
+        }
+      ]
+    }
   ]
 ];
