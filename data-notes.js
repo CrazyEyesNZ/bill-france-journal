@@ -64,7 +64,7 @@ const noteData = [
   ],
   [
     "Wednesday, 1 October 1941",
-    "Moa, the first to be commissioned, started life as HMS Moa. Kiwi and Tui, commissioned after the Royal New Zealand Navy came into being on 1 October, were HMNZ ships from the start.",
+    "On 1 October 1941, the New Zealand Naval Forces formally became the Royal New Zealand Navy. New Zealand vessels consequently changed from HMS to HMNZS.\n\nMoa, the first to be commissioned, started life as HMS Moa. Kiwi and Tui were commissioned after the change and carried the HMNZS prefix from the start.",
     ""
   ],
   [
