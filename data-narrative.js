@@ -1094,7 +1094,7 @@ const narrativeData = [
   ],
   [
     "Sunday, 12 July 1942",
-    "Sunday began with action stations before the guns were cleaned. Food was becoming a problem, and the men were now rationed on bread.\n\nSome of the meat had gone rotten, leaving Bill to go without meals. He was plainly unimpressed with the food situation.\n\nThere was another unpleasant development aboard as well: crabs had broken out among the men. Bill could only hope that he managed to avoid catching them."
+    "“The war ceased,” Bill wrote as Sunday brought divisions and church. They reached Palmyra at 8.30 a.m. It was hot and showery, and the usual routine continued. They picked up the ship they had come to meet and carried on."
   ],
   [
     "Monday, 13 July 1942",
