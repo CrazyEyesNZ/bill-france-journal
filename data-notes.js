@@ -424,8 +424,8 @@ const noteData = [
   ],
   [
     "Friday, 12 December 1941",
-    "HMNZS Scarba (T155) — one of four Isles-class anti-submarine/minesweeping trawlers acquired in Britain for the RNZN, together with Inchkeith, Sanda and Killegray. Scarba was herself newly commissioned and preparing for eventual service in New Zealand waters. On 12 December Tui berthed alongside her at Port Edgar, placing two newly acquired RNZN minesweepers together during their working-up period in Scotland. Scarba was commanded by Lieutenant-Commander Peter Phipps DSC, who later became Chief of Naval Staff.",
-    "https://navymuseum.co.nz/explore/by-collections/ships/inchkeith-isles-class-minesweeper/"
+    "HMNZS Scarba (T175) — one of four Isles-class anti-submarine/minesweeping trawlers acquired in Britain for the RNZN, together with Inchkeith, Sanda and Killegray. Scarba was herself newly commissioned and preparing for eventual service in New Zealand waters. On 12 December Tui berthed alongside her at Port Edgar, placing two newly acquired RNZN minesweepers together during their working-up period in Scotland. Scarba was commanded by Lieutenant-Commander Peter Phipps DSC, who later became Chief of Naval Staff.",
+    "https://navyleague.org.au/wp-content/uploads/2019/12/The-Navy-Vol_53_Part1-1991-Jan-and-Apr-1993.pdf#page=40"
   ],
   [
     "Saturday, 13 December 1941",

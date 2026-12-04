@@ -4430,7 +4430,7 @@ const photoData = [
         "WWII",
         "World War II"
       ],
-      "description": "HMNZS Scarba (T175), an Isles-class anti-submarine and minesweeping trawler, photographed during the 1942 voyage from Scotland to New Zealand. The vessel appears to have been photographed part-way through repainting, with a large section of the forward hull still noticeably lighter than the newly painted areas. The flotilla's ships underwent regular painting and maintenance during the voyage; Bill's journal specifically records Tui being painted grey in February 1942, providing contemporary evidence of this work being undertaken within the flotilla.",
+      "description": "This photograph from the 1942 voyage from Scotland to New Zealand is catalogued as HMNZS Scarba (T175), an Isles-class anti-submarine and minesweeping trawler. The full pennant number is indistinct in this scan. The vessel appears to have been photographed part-way through repainting, with a large section of the forward hull still noticeably lighter than the newly painted areas. The flotilla's ships underwent regular painting and maintenance during the voyage; Bill's journal specifically records Tui being painted grey in February 1942, providing contemporary evidence of this work being undertaken within the flotilla.",
       "people": [],
       "faceCount": 0,
       "companionPhotos": [],
