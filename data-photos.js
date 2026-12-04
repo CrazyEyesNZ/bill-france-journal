@@ -4246,7 +4246,9 @@ const photoData = [
         "World War II"
       ],
       "description": "Two New Zealand sailors pose with bicycles outside a substantial residence in Bermuda in April 1942. The building shows characteristic Bermudian construction, with pale masonry walls, shuttered windows and a stepped limestone roof designed to collect rainwater. Bicycles were a major form of civilian transport in Bermuda, where private motor cars were prohibited until after the Second World War.",
-      "people": [],
+      "people": [
+        "William France"
+      ],
       "faceCount": 0,
       "companionPhotos": [],
       "journalEntries": [
@@ -11353,7 +11355,12 @@ const photoData = [
           "date": "Sunday, 19 April 1942",
           "caption": "William and Bert France with bicycles in Bermuda"
         }
-      ]
+      ],
+      "thumbnailCrop": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      }
     }
   ]
 ];
