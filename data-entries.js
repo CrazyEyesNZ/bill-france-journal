@@ -807,7 +807,7 @@ const entryData = [
   ],
   [
     "Sunday, 4 January 1942",
-    "Hello raining and rather rough – rigged life-lines around the ship. Only two watches 4 on 4 off. Hope we have a decent trip around the north of Scotland to Tokomaru. Pipe down at 4 pm think I will put my head down. Have a lot of work to do later on. Phew rough as hell – this North Sea is worse than it is talked about. Bert first one seasick O.K. after. Hello I injured myself again in bed rest of trip ordered to hospital when we arrive. From here on until 12th January every day was practically the same. Some swell weather was had during my stay in sick-bay.",
+    "Hello raining and rather rough – rigged life-lines around the ship. Only two watches 4 on 4 off. Hope we have a decent trip around the north of Scotland to Tobermory. Pipe down at 4 pm think I will put my head down. Have a lot of work to do later on. Phew rough as hell – this North Sea is worse than it is talked about. Bert first one seasick O.K. after. Hello I injured myself again in bed rest of trip ordered to hospital when we arrive. From here on until 12th January every day was practically the same. Some swell weather was had during my stay in sick-bay.",
     [
       "Bert"
     ]
