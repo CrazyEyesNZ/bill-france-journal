@@ -874,7 +874,7 @@ const narrativeData = [
   ],
   [
     "Saturday, 2 May 1942",
-    "It was doubtful whether they would reach Colón that night. Sanda was having trouble, and the ships were reduced to simply cruising along at about six knots. Hells bells.\n\nIt was doubtful whether they would arrive that night. Sanda was having trouble, and they were only making about six knots. Hells bells. They passed a few ships, and it rained during the night."
+    "It was doubtful whether they would arrive that night. Sanda was having trouble, and they were only making about six knots. Hells bells. They passed a few ships, and it rained during the night."
   ],
   [
     "Sunday, 3 May 1942",
